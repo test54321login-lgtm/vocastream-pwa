@@ -1,0 +1,19 @@
+{
+  "name": "vocastream-pwa",
+  "version": "1.0.0",
+  "description": "Premium Text-to-Speech PWA with dual engine support",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.3.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
